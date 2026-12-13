@@ -1,56 +1,90 @@
 # Placeholder. Must be an absolute URL or the theme's structured data breaks the build.
 # The site workflow overrides it with the SITE_URL repository variable.
 baseURL = "https://example.org/"
-locale = "en-us"
+defaultContentLanguage = "en"
 title = "Ben Arellano"
-theme = "PaperMod"
+theme = "blowfish"
 enableRobotsTXT = true
 
 [taxonomies]
   tag = "tags"
   category = "categories"
 
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.highlight]
+  noClasses = false
+
+[languages.en]
+  locale = "en-us"
+  label = "English"
+  weight = 1
+  title = "Ben Arellano"
+  [languages.en.params]
+    description = "Senior IT Infrastructure Architect. Case studies, a year-by-year record, and a weekly log of what I shipped."
+    dateFormat = "2 January 2006"
+  [languages.en.params.author]
+    name = "Ben Arellano"
+    headline = "Senior IT Infrastructure Architect"
+    bio = "Azure, Microsoft 365, identity and network security. Every week I write down what I shipped and what it changed."
+    links = [
+      { linkedin = "https://www.linkedin.com/in/benjaarellano/" },
+      { github = "https://github.com/ben2mx" },
+    ]
+
 [params]
-  env = "production"
-  author = "Ben Arellano"
-  description = "Senior IT Infrastructure Architect. Case studies, a year-by-year record, and a weekly log of what I shipped."
-  defaultTheme = "auto"
-  mainSections = ["weekly", "case-studies"]
-  ShowPostNavLinks = true
-  ShowReadingTime = false
+  colorScheme = "ocean"
+  defaultAppearance = "light"
+  autoSwitchAppearance = true
+  enableSearch = false
+  mainSections = ["case-studies"]
 
-  [params.homeInfoParams]
-    Title = "Ben Arellano"
-    Content = "Senior IT Infrastructure Architect. Azure, Microsoft 365, identity and network security. Every week I write down what I shipped and what it changed."
+  [params.header]
+    layout = "fixed-fill-blur"
 
-  [[params.socialIcons]]
-    name = "linkedin"
-    url = "https://www.linkedin.com/in/benjaarellano/"
-  [[params.socialIcons]]
-    name = "github"
-    url = "https://github.com/ben2mx"
+  [params.homepage]
+    layout = "hero"
+    showRecent = true
+    showRecentItems = 12
+    showMoreLink = true
+    showMoreLinkDest = "/case-studies/"
+    cardView = true
+
+  [params.article]
+    showDate = true
+    showReadingTime = false
+    showTableOfContents = true
+    showPagination = true
+    showHero = true
+    heroStyle = "big"
+    showBreadcrumbs = true
+
+  [params.list]
+    showCards = true
+    cardView = true
+    groupByYear = false
 
 [[menu.main]]
   name = "Case studies"
-  url = "/case-studies/"
+  pageRef = "/case-studies"
   weight = 5
 [[menu.main]]
   name = "Years"
-  url = "/years/"
+  pageRef = "/years"
   weight = 7
 [[menu.main]]
   name = "Weekly"
-  url = "/weekly/"
+  pageRef = "/weekly"
   weight = 10
 [[menu.main]]
   name = "Categories"
-  url = "/categories/"
+  pageRef = "/categories"
   weight = 15
 [[menu.main]]
   name = "About"
-  url = "/about/"
+  pageRef = "/about"
   weight = 20
 [[menu.main]]
   name = "How it's built"
-  url = "/how-its-built/"
+  pageRef = "/how-its-built"
   weight = 30
