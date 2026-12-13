@@ -8,6 +8,12 @@ tags: ["automation", "integration", "oauth", "key-vault", "erp"]
 summary: "Our ERP's warehouse label printing depended on someone pasting a fresh cloud token in every 10 days. I proved why the first automation attempt could never work, then built a small Azure service that keeps the token current on its own, with no stored passwords."
 ---
 
+> **At a glance**
+>
+> - **Problem:** Warehouse label printing stopped unless someone pasted a fresh cloud token into the ERP every 10 days.
+> - **What I did:** Proved why the first automation attempt could never work, then built a small Azure service that renews the token on its own.
+> - **Result:** The 10-day manual job is gone, with no stored passwords: credentials live in Key Vault behind a managed identity.
+
 ## The problem
 
 Our warehouse label printing runs from the ERP (Dynamics 365 Finance and Supply Chain Management) through BarTender Cloud. BarTender's API token expires every 10 days, and the ERP stores that token as a plain, static string. So every 10 days someone had to paste in a fresh one, or label printing stopped. It was one person's job to remember, and nothing covered them when they were out.

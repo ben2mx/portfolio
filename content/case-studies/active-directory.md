@@ -8,6 +8,12 @@ tags: ["identity", "security", "kerberos", "least-privilege"]
 summary: "I cut our Active Directory health-scan score from 100 to 71 (lower is better) with a tiered admin model and a krbtgt double rotation, then kept going: everyday accounts lost their write rights, and 39 misplaced computers went back to the right site."
 ---
 
+> **At a glance**
+>
+> - **Problem:** An Active Directory health scan scored us 100 out of 100 (critical), with admins doing daily work on all-powerful accounts.
+> - **What I did:** Built a tiered admin model, rotated the domain's master Kerberos key twice, and stripped write rights from everyday accounts.
+> - **Result:** Score down from 100 to 71, each point traced to a fix, and recurring SharePoint authentication outages stopped.
+
 ## The problem
 
 In early 2026 a PingCastle scan, a free tool that grades Active Directory health from 0 to 100 where lower is better, scored us **100 out of 100, critical.** The worst category was privileged accounts.

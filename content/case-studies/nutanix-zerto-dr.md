@@ -6,7 +6,14 @@ years: "2023-2026"
 categories: ["nutanix", "zerto", "rubrik", "vmware-vsphere"]
 tags: ["backup-dr", "virtualization", "capacity", "cost"]
 summary: "I stopped a planned expansion of our main server cluster by checking what it was meant to house (an empty backup VM), then reversed my own deployment. Separately, I found 15 production servers that could not fail over to our disaster-recovery site and designed the fix."
+weight: 2
 ---
+
+> **At a glance**
+>
+> - **Problem:** A cluster expansion was about to be bought to house an empty VM, and 15 production servers could not fail over to the DR site.
+> - **What I did:** Checked what the expansion was for, reversed my own deployment, and designed replication for the unprotected servers.
+> - **Result:** No hardware purchase, 15 TB and 48 GB of memory back to production, and all 15 servers now replicate to the recovery site.
 
 ## The problem
 

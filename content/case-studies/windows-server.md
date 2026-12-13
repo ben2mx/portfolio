@@ -8,6 +8,12 @@ tags: ["firmware", "automation", "remote", "availability", "servers"]
 summary: "I brought the BIOS, remote-management firmware and full service pack on our three IT-owned HPE servers to current in one evening, fully remote, with outages of about 5 and 20 minutes. Alongside it, smaller fixes to admin sessions, drive sizing and log sizes on the Windows server estate."
 ---
 
+> **At a glance**
+>
+> - **Problem:** Three critical HPE servers, including a domain controller, had fallen up to two years behind on firmware.
+> - **What I did:** Updated BIOS, management firmware and the full service pack in one evening, fully remote.
+> - **Result:** All three on current, vendor-supported firmware, with outages of about 5 and 20 minutes and no site visits.
+
 ## The problem
 
 Three physical HPE servers run things the business notices immediately. One is a domain controller that holds the key directory roles. The other two are each the only VMware host at their site. They carry authentication, file shares and network sign-in for three sites, one of them in another country.

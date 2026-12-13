@@ -8,6 +8,12 @@ tags: ["email", "microsoft-365", "migration", "cleanup"]
 summary: "I put the on-premises mail server back in vendor support, fixed application mail that was silently being rejected for about 240 people, traced an executive's full mailbox to a keep-forever retention setting, and finished retiring the old mail-filtering service's leftovers."
 ---
 
+> **At a glance**
+>
+> - **Problem:** The last on-premises Exchange server was out of support, certificates were near expiry, and app mail was silently rejected for about 240 people.
+> - **What I did:** Brought the server back into support, renewed certificates, fixed the mail routing, and traced an executive's full mailbox to a retention setting.
+> - **Result:** Supported and patched again, about 240 people get application mail, and the old filtering leftovers are gone.
+
 ## The problem
 
 Our mail lives in Exchange Online, but one on-premises Exchange server remains. It holds no mailboxes. It manages the hybrid setup and relays mail for applications, scanners and copiers. Because nothing visible depended on it, several things had quietly gone wrong at once.

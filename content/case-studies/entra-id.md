@@ -6,7 +6,14 @@ years: "2026"
 categories: ["entra-id", "azure"]
 tags: ["identity", "sso", "scim", "automation", "saas"]
 summary: "Two business teams needed sign-in and account provisioning for new enterprise SaaS platforms. I built both on our existing Entra ID tenant without vendor services, so access now starts and stops with a group membership."
+weight: 3
 ---
+
+> **At a glance**
+>
+> - **Problem:** GitHub Enterprise was stalled for weeks waiting on a consultant, and ChatGPT Enterprise seats were created by hand and never removed.
+> - **What I did:** Built single sign-on and automatic provisioning for both on our existing Entra ID tenant, driven by group membership.
+> - **Result:** About 45 minutes of work instead of a 2–4 hour consultant session; access now starts and stops with a group.
 
 ## The problem
 

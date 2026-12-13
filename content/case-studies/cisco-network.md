@@ -8,6 +8,12 @@ tags: ["networking", "performance", "wireless", "change-control", "automation"]
 summary: "I moved the Cisco switch fleet onto recommended software, cut a busy switch stack's CPU from 68% to 10% with one uplink setting and a self-reverting script, and fixed the clocks, logs, buffers and sign-in rules that were quietly causing trouble."
 ---
 
+> **At a glance**
+>
+> - **Problem:** About 20 sites of switches on aging software, with no tracking of clocks or logs, and a main-office stack running near 70% CPU.
+> - **What I did:** Moved the fleet to recommended software and fixed the busy stack with one uplink setting plus a self-reverting script.
+> - **Result:** Stack CPU fell from 68% to 10%, and wired 802.1X rejections went from up to 353 a day to zero.
+
 ## The problem
 
 The network spans about 20 sites: Cisco switches and wireless controllers, a Meraki wireless estate, and Windows RADIUS servers that handle Wi-Fi and 802.1X sign-in. It grew over many years, and nothing tracked the basics: which software each switch ran, whether its clock was right, where its logs went, or why a stack was slow.

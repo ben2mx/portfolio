@@ -8,6 +8,12 @@ tags: ["virtualization", "performance", "identity", "networking", "security"]
 summary: "I measured before changing anything, then fixed how 27 servers saw their CPUs, cut an oversized monitoring server by 20 virtual CPUs, moved hypervisor admin rights onto one group, and stopped a network fault the switch logged about 350 times a day."
 ---
 
+> **At a glance**
+>
+> - **Problem:** A 126-VM vSphere estate had picked up years of habits that cost performance, licensing room and control.
+> - **What I did:** Measured first, then fixed CPU layout on 27 servers, right-sized the monitoring server and put admin rights on one group.
+> - **Result:** 20 virtual CPUs back to the cluster, no everyday account can administer the hypervisor, and a network fault logged about 350 times a day stopped.
+
 ## The problem
 
 I have run our VMware vSphere environment since 2023: 126 virtual machines across four sites. Over the years it picked up the habits most environments do. None of them caused an outage, but each one cost performance, licensing room or control.

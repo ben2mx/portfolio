@@ -6,7 +6,14 @@ years: "2024-2026"
 categories: ["defender-endpoint", "intune", "sccm"]
 tags: ["endpoint", "security", "automation", "device-management"]
 summary: "I moved attack-surface rules from log-only to blocking across the company's PCs, gave developers their own rule set so exceptions stopped weakening everyone else's, traced a stalled disk-encryption rollout to one policy setting, and replaced a false 'compliant' on Macs with a real test."
+weight: 1
 ---
+
+> **At a glance**
+>
+> - **Problem:** Defender was installed everywhere but mostly only logging, and every exception loosened the rules for the whole company.
+> - **What I did:** Moved the key attack-surface rules from audit to block, gave developers their own rule set, and replaced a false "compliant" on Macs with a real test.
+> - **Result:** Credential theft, web shells and unknown programs are now blocked on company PCs, and the shared exclusion list can finally shrink.
 
 ## The problem
 

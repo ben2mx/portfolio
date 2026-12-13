@@ -8,6 +8,12 @@ tags: ["firewalls", "security", "reliability", "change-control", "automation"]
 summary: "I reviewed all three Palo Alto firewall pairs against the vendor's own guidance, turned 50+ findings into one ranked change, and applied it site by site in a single evening with no downtime. Earlier I locked domain controllers off the open internet and fixed a firewall certificate nobody else could crack."
 ---
 
+> **At a glance**
+>
+> - **Problem:** Six Palo Alto firewalls in three pairs had been built piece by piece and never reviewed as a whole.
+> - **What I did:** Reviewed all three pairs against vendor guidance and turned 50+ findings into one ranked change.
+> - **Result:** All three pairs hardened in one evening with no downtime, and domain controllers moved off open internet access.
+
 ## The problem
 
 Six Palo Alto firewalls, in three high-availability pairs, protect our main sites. They had been built and adjusted piece by piece, and nobody had looked at them as a whole. Three kinds of gap had built up.

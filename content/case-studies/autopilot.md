@@ -8,6 +8,12 @@ tags: ["endpoint", "apple", "autopilot", "monitoring", "automation"]
 summary: "I reconnected Apple Business Manager to Entra ID after it sat broken for 16 months, built monitoring so Apple's expiring certificates can't go quiet again, and fixed the Autopilot settings that had pushed the team back to manual builds."
 ---
 
+> **At a glance**
+>
+> - **Problem:** Apple sign-in had been broken for 16 months, and slow Autopilot enrollment had pushed the team back to building PCs by hand.
+> - **What I did:** Reconnected Apple Business Manager to Entra ID, added certificate expiry alerts, and fixed the Autopilot settings.
+> - **Result:** Apple sign-in works again, with 30 days' warning before expiry, and enrollment targets 30–60 minutes instead of 3–4 hours.
+
 ## The problem
 
 Two endpoint systems had quietly degraded. Both belong to the endpoint team, and I helped from the identity and cloud side.
