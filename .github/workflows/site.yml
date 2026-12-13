@@ -12,7 +12,7 @@ permissions:
 
 # Actions are pinned to an exact commit so a re-tagged release cannot change what runs.
 env:
-  HUGO_VERSION: 0.165.0
+  HUGO_VERSION: 0.172.2
   HUGO_SHA256: b4fab4477743c0f1fcfe85072a71156d78f97e4724f0d8bb3b1b1ff2f53ce3ac
 
 jobs:

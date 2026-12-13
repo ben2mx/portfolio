@@ -37,7 +37,7 @@ enableRobotsTXT = true
   defaultAppearance = "light"
   autoSwitchAppearance = true
   enableSearch = false
-  mainSections = ["weekly", "case-studies"]
+  mainSections = ["case-studies"]
 
   [params.header]
     layout = "fixed-fill-blur"
@@ -45,9 +45,9 @@ enableRobotsTXT = true
   [params.homepage]
     layout = "hero"
     showRecent = true
-    showRecentItems = 6
+    showRecentItems = 12
     showMoreLink = true
-    showMoreLinkDest = "/weekly/"
+    showMoreLinkDest = "/case-studies/"
     cardView = true
 
   [params.article]
